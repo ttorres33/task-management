@@ -14,7 +14,7 @@ user-invocable: true
 - `templates/` - Reusable task templates (e.g., blog post checklist, event prep)
 - `memories/` - Reference items and context (not actionable)
 - `bugs/` - Issues and problems to fix
-- `completed/` - Archived one-time tasks that have been finished
+- `completed/` - Archived one-time tasks and ideas that have been finished
 - `import/` - Temporary folder for reviewing imported items before moving to appropriate folders
 
 ## Task File Format
@@ -44,7 +44,7 @@ Task content here.
 ### Optional Fields
 
 - `due: YYYY-MM-DD` - Due date (required for tasks, optional for ideas)
-- `completed: YYYY-MM-DD` - Completion date for finished one-time tasks
+- `completed: YYYY-MM-DD` - Completion date for finished one-time tasks and ideas
 - `recurrence: monthly | quarterly | weekly | biweekly | yearly` - For recurring tasks
 - `recurrence_day: N` - Day of month for recurring tasks
 - `status: in-progress | noodling | someday` - For idea files only (not used in tasks/)
@@ -62,6 +62,7 @@ Task content here.
   - `noodling` - Thinking about it, exploring, might become in-progress
   - `someday` - Parked for later, not active now
 - When an idea gets a due date, move it to tasks/
+- When an idea is finished without ever becoming a task, add `completed:` date and move it to completed/ by hand (`/archive` only looks in tasks/)
 
 ### templates/
 - Copy template, add due date and specifics, save to tasks/
@@ -76,7 +77,7 @@ Task content here.
 - When fixed, add `completed:` date and move to completed/
 
 ### completed/
-- Contains finished tasks with `completed:` date
+- Contains finished tasks and ideas with `completed:` date
 - Keeps active tasks/ folder clean
 - Never put recurring tasks here
 
