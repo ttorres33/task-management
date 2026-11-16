@@ -9,8 +9,11 @@ Obsidian vault.
 
 ## Installation
 
-```bash
-claude plugins add teresa-torres-plugins/task-management
+In Claude Code, run:
+
+```
+/plugin marketplace add https://github.com/ttorres33/teresa-torres-plugins.git
+/plugin install task-management@teresa-torres-plugins
 ```
 
 Then, from inside the folder you want to use as your tasks root:
